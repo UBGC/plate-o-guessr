@@ -12,7 +12,26 @@ html, body { height: 100%; margin: 0; font-family: sans-serif; }
   font-size: 14px;
   max-width: 840px;
 }
+#hud .plate {
+  background-image: url("euroband_white.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+}
 
+/* Pas i gwiazdki są już narysowane w JPG-u. */
+#hud .plate .euroband {
+  background: transparent;
+}
+
+#hud .plate .eu-stars {
+  display: none;
+}
+
+/* Włączaj tę klasę tylko dla elektrycznego pojazdu z Polski. */
+#hud .plate.is-electric {
+  background-image: url("euroband_green.jpg");
+}
 .hud-top {
   display: flex;
   align-items: center;
@@ -49,51 +68,64 @@ html, body { height: 100%; margin: 0; font-family: sans-serif; }
       cursor: pointer; background: #2563eb; color: #fff;
     }
     button:disabled { background: #888; cursor: not-allowed; }
-  .plate {
-  display: flex;
-  align-items: center;
-  border: 3px solid #000;
-  border-radius: 6px;
-  background: #fff;
-  height: 70px;
-  padding: 0 10px;
+#hud .plate {
+  position: relative;
+  display: block;
+  box-sizing: border-box;
+  width: min(320px, 78vw);
+  aspect-ratio: 4 / 1;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  overflow: hidden;
   font-family: 'Roboto Condensed', 'Arial Black', sans-serif;
 }
 
-.euroband {
-  width: 42px;
+#hud .plate .euroband {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  display: block;
+  box-sizing: border-box;
+  width: 19.5%;
   height: 100%;
-  background: #003399; /* niebieski */
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  margin-right: 10px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
   color: #fff;
-  font-size: 12px;
-  font-weight: bold;
-  border-top-left-radius: 3px;
-  border-bottom-left-radius: 3px;
-  position: relative;
 }
 
-.eu-stars {
-  width: 26px;
-  height: 26px;
-  background: url("eu_banner.png") no-repeat center/contain;
-  margin-bottom: 4px;
+#hud .plate .eu-stars {
+  display: none;
 }
 
-
-.country {
-  font-size: 16px;
-  margin-top: 4px;
+#hud .plate .country {
+  position: absolute;
+  bottom: 5%;
+  left: 50%;
+  margin: 0;
+  transform: translateX(-50%);
+  color: #fff;
+  font-size: clamp(11px, 3.5vw, 14px);
+  line-height: 1;
   letter-spacing: 1px;
 }
 
-.plate-text {
-  font-size: 38px;
-  letter-spacing: 6px;
+#hud .plate .plate-text {
+  position: absolute;
+  top: 50%;
+  right: 2%;
+  left: 20%;
+  margin: 0;
+  transform: translateY(-50%);
+  text-align: center;
+  white-space: nowrap;
+  font-size: clamp(22px, 9vw, 34px);
+  line-height: 1;
+  letter-spacing: clamp(1px, 1vw, 4px);
   font-weight: bold;
   color: #000;
 }

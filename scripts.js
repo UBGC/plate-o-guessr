@@ -1265,18 +1265,101 @@
     {p:"HX",name:"Höxter",          lat:51.7773,lng:9.3957},
     {p:'HY',name:"Hoyerswerda",     lat:51.4328,lng:14.2299},
     {p:"HZ",name:"Harz",            lat:51.6543,lng:10.3326},
+    {p:"IGB",name:"St. Ingbert",    lat:49.2746,lng:7.1104},
+    {p:"IK",name:"Ilm-Kreis",       lat:50.8422,lng:10.9481},
+    {p:"IL",name:"Ilmenau",         lat:50.6846,lng:10.9240},
+    {p:"ILL",name:"Illertissen",    lat:48.2233,lng:10.0999},
+    {p:"IN",name:"Ingolstadt",      lat:48.7445,lng:11.4370},
+    {p:"IZ",name:"Itzehoe",         lat:53.9240,lng:9.5099},
+    {p:"J",name:"Jena",             lat:50.9249,lng:11.5875},
+    {p:"JE",name:"Jessen",          lat:51.7927,lng:12.9549},
+    {p:"JL",name:"Jerichower Land",lat:52.2745, lng:11.8406},
+    {p:"JÜL",name:"Jülich",         lat:50.9193,lng:6.3680},
+    {p:"K",name:"Köln",             lat:50.9436,lng:6.9581},
+    {p:"KA",name:"Karlsruhe",       lat:48.9934,lng:8.4020},
+    {p:"KB",name:"Korbach",         lat:51.2788,lng:8.8731},
+    {p:"KC",name:"Kronach",         lat:50.2397,lng:11.3202},
+    {p:"KE",name:"Kempten",         lat:47.7118,lng:10.3174},
+    {p:"KEH",name:"Kelheim",        lat:48.9176,lng:11.8933},
+    {p:"KEL",name:"Kehl",           lat:48.5767,lng:7.8067},
+    {p:"KEM",name:"Kemnath",        lat:49.8720,lng:11.8906},
+    {p:"KF",name:"Kaufbeuren",      lat:47.8756,lng:10.6299},
+    {p:"KG",name:"Bad Kissingen",   lat:50.1915,lng:10.0797},
+    {p:"KH",name:"Bad Kreuznach",   lat:49.8423,lng:7.8666},
+    {p:"KI",name:"Kiel",            lat:54.3148,lng:10.1319},
+    {p:"KIB",name:"Kirchheimbolanden",lat:49.6686,lng:8.0165},
+    {p:"KK",name:"Kempen-krefeld",  lat:51.3258,lng:6.5702},
+    {p:"KL",name:"Kaiserslautern",  lat:49.4359,lng:7.7686},
+    {p:"KLE",name:"Kleve",          lat:51.7898,lng:6.1459},
+    {p:"KLZ",name:"Klötze",         lat:52.6263,lng:11.1618},
+    {p:"KM",name:"Kamenz",          lat:51.2751,lng:14.0923},
+    {p:"KN",name:"Konstanz",        lat:47.6586,lng:9.1775},
+    {p:"KO",name:"Koblenz",         lat:50.3507,lng:7.5882},
+    {p:"KÖN",name:"Bad Königshofen",lat:50.2992,lng:10.4674},
+    {p:"KÖT",name:"Köthen",         lat:51.7522,lng:11.9890},
+    {p:"KÖZ",name:"Kötzting",       lat:49.1730,lng:12.8521},
+    {p:"KR",name:"Krefeld",         lat:51.3256,lng:6.57042},
+    {p:"KRU",name:"Krumbach",       lat:48.2478,lng:10.3584},
+    {p:"KS",name:"Kassel",          lat:51.3188,lng:9.4885},
+    {p:"KT",name:"Kitzingen",       lat:49.7324,lng:10.1553},
+    {p:"KU",name:"Kulmbach",        lat:50.1097,lng:11.4518},
+    {p:"KÜN",name:"Künzelsau",      lat:49.2793,lng:9.6877},
+    {p:"KUS",name:"Kusel",          lat:49.5382,lng:7.4105},
+    {p:"KW",name:"Königs Wusterhausen",lat:52.2965,lng:13.6313},
+    {p:"KY",name:"Kyritz",          lat:52.9421,lng:12.3906},
+    {p:"KYF",name:"Kyffhäuserkreis",lat:51.3575,lng:11.1006},
+    {p:"L",name:"Leipzig",          lat:51.3397,lng:12.3731},
+    {p:"LA",name:"Landshut",        lat:48.5474,lng:12.1350},
+    {p:"LAN",name:"Landau",         lat:49.1981,lng:8.1262},
+    {p:"LAU",name:"Lauf",           lat:49.5125,lng:11.2775},
+    {p:"LB",name:"Ludwigsburg",     lat:48.8920,lng:9.1853},
+    {p:"LBS",name:"Bad Lobenstein", lat:50.4522,lng:11.6417},
+    {p:"LBZ",name:"Lübz",           lat:53.4667,lng:12.0255},
+    {p:"LC",name:"Luckau",          lat:51.8526,lng:13.7152},
+    {p:"LD",name:"Landau",          lat:49.1981,lng:8.1262},
+    {p:"LDK",name:"Lahn-Dill Kreis",lat:50.5657,lng:8.5038},
+    {p:"LDS",name:"Landkreis Dahme-Spreewald",lat:51.9398,lng:13.8769},
+    {p:"LEO",name:"Leoberg",        lat:48.7996,lng:9.0035},
+    {p:"LER",name:"Leer",           lat:53.2313,lng:7.4649},
+    {p:"LEV",name:"Leverkusen",     lat:51.0317,lng:6.9909},
+    {p:"LF",name:"Laufen",          lat:47.9335,lng:12.9224},
+    {p:"LG",name:"Lüneburg",        lat:53.2499,lng:10.4196},
+    {p:"LH",name:"Lüdinghausen",    lat:51.7624, lng:7.4309},
+    {p:"LI",name:"Lindau",          lat:47.5521, lng:9.7022},
+    {p:"LIB",name:"Bad Liebenwerda",lat:51.5147, lng:13.3935},
+    {p:"LIF",name:"Lichtenfels",    lat:50.1461, lng:11.0585},
+    {p:"LIP",name:"Lippe",           lat:51.9407, lng:8.8730},
+    {p:"LL",name:"Landsberg am Lech",lat:48.0474,lng:10.8718},
+    {p:"LM",name:"Limburg",         lat:50.3839, lng:8.0620},
+    {p:"LN",name:"Landkreis Dahme-Spreewald",lat:51.9398,lng:13.8769},
+    {p:"Lö",name:"Lörach",          lat:47.6184, lng:7.6679},
+    {p:"LöB",name:"Löbau",           lat:51.0997, lng:14.6705},
+    {p:"LOS",name:"Landkreis Oder-Spree",lat:52.1778,lng:14.2514},
+    {p:"LP",name:"Lippstadt",       lat:51.6707,lng:8.3484},
+    {p:"LR",name:"Lahr",            lat:48.3410,lng:7.8354},
+    {p:"LRO",name:"Rostock",        lat:54.0781,lng:12.1316},
+    {p:"LSA",name:"Sachsen-Anhalt", lat:52.1305,lng:11.6272},
+    {p:"LSN",name:"Landtag Sachsen",lat:51.0571,lng:13.7332},
+    {p:"LSZ",name:"Bad Langensalza",lat:51.1015,lng:10.6407},
+    {p:"LU",name:"Ludwigshafen",    lat:49.4933,lng:8.3816},
+    {p:"LüN",name:"Lünen",          lat:51.6171,lng:7.5285},
+    {p:"LUP",name:"Ludwigslust",    lat:53.3349,lng:11.4941},
+    {p:"LWL",name:"Ludwigslust",    lat:53.3349,lng:11.4941},
   ];
   const COUNTRY_PREFIXES = [
-    { code: "PL", label: "PL", prefixes: PL_PREFIXES, charset: "0123456789ACEFGHJKLMNPQRSTUVWXY",normal_color:"#FFFFFF",electricStyle:"background",background:"#94C973" },
-    { code: "PL", label: "PL", prefixes: PL_PROFESSIONAL_PREFIXES, charset: "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ",normal_color:"#FFFFFF",electricStyle:"background",background:"#94C973" },
-    { code: "D",  label: "D",  prefixes: DE_PREFIXES, charset: "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ",normal_color:"#FFFFFF",electricStyle:"suffix",suffix:"E" },
+    { code: "PL", label: "PL", prefixes: PL_PREFIXES, charset: "0123456789ACEFGHJKLMNPQRSTUVWXY", electricStyle: "texture", normalTexture: "euroband_white.jpg", electricTexture: "euroband_green.jpg" },
+    { code: "PL", label: "PL", prefixes: PL_PROFESSIONAL_PREFIXES, charset: "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ", electricStyle: "texture", normalTexture: "euroband_white.jpg", electricTexture: "euroband_green.jpg" },
+    { code: "D", label: "D", prefixes: DE_PREFIXES, charset: "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ", electricStyle: "suffix", suffix: "E", normalTexture: "euroband_white.jpg" },
   ];
   let activeCountryPrefixes = COUNTRY_PREFIXES.slice();
   let activePartyCode = "";
-
+  function updateHudPlateTexture(texture) {
+    if (!plateEl) return;
+    plateEl.classList.toggle("is-electric", texture === "euroband_green.jpg");
+  }
   // Generator numeru
-  function randomNumberPart(prefix, suffix, label) {
-    const chars = COUNTRY_PREFIXES.find(it => it.code === label).charset;
+  function randomNumberPart(prefix, suffix, charset) {
+    const chars = charset || "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ";
     const len = 7-prefix.length;
 
     let part = Array.from({ length: len }, 
@@ -1295,14 +1378,17 @@
     const it = country.prefixes[Math.floor(Math.random() * country.prefixes.length)];
     const isElectric = Math.random() < 0.10;
     return {
-      text: `${it.p} ${randomNumberPart(it.p, it.s, country.code)}`,
+      text: `${it.p} ${randomNumberPart(it.p, it.s, country.charset)}`,
       area: it.name,
       coord: { lat: it.lat, lng: it.lng },
       prefix: it.p,
       country: country.label,
       electric: isElectric,
       electricStyle: country.electricStyle,
-      suffix: COUNTRY_PREFIXES.find(it => it.code === country.code).suffix || "",
+      plateTexture: isElectric && country.electricStyle === "texture"
+        ? country.electricTexture
+        : country.normalTexture,
+      suffix: country.suffix || "",
     };
   }
 
@@ -1328,7 +1414,8 @@
   }
 
   // UI
-  const plateEl = document.getElementById("plate");
+  const plateEl = document.querySelector("#hud .plate");
+  const plateText = document.getElementById("plateText");
   const roundEl = document.getElementById("round");
   const maxRoundsEl = document.getElementById("maxRounds");
   const scoreEl = document.getElementById("score");
@@ -1522,33 +1609,16 @@
 
     current=randomPlate();
     window.currentPlate = current;
-    document.getElementById("plateText").textContent = current.text;
-    if (current.electric) {
+    if (countryCode) countryCode.textContent = current.country;
+    updateHudPlateTexture(current.plateTexture);
 
-      if (current.electricStyle === "background") {
-
-        plateText.style.background = "#00b050";
-        plateText.textContent = current.text;
-      } else if (current.electricStyle === "suffix") {
-
-        const last = current.text.slice(-1);
-
-        plateText.innerHTML =
-            current.text.slice(0, -1) +
-            current.suffix
-
-      } else {
-
-        plateText.textContent = current.text;
-      }
-
-    } else {
-
+    if (plateText) {
       plateText.style.background = "";
       plateText.style.color = "";
-      plateText.textContent = current.text;
-  }
-    if (countryCode) countryCode.textContent = current.country;
+      plateText.textContent = current.electric && current.electricStyle === "suffix" && current.suffix
+        ? current.text.slice(0, -1) + current.suffix
+        : current.text;
+    }
     distanceEl.textContent="–"; roundPtsEl.textContent="–";
     map.setView([52,19.5],6);
 
